@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayush Kumar Singh - Creative Developer</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f5faff;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #3a8dde, #b3e5ff);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            animation: fadeInDown 1s ease-in-out;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+        }
+        header p {
+            font-size: 1.3em;
+        }
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+        h2 {
+            color: #3a8dde;
+            margin-bottom: 10px;
+            animation: fadeInUp 0.8s ease-in-out;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            animation: fadeIn 1.2s ease-in-out;
+        }
+        .project-card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        .project-card img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        .contact {
+            text-align: center;
+            padding: 20px;
+            background-color: #e6f4ff;
+            border-radius: 10px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #3a8dde;
+            color: white;
+        }
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+        @keyframes fadeInUp {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+        @keyframes fadeInDown {
+            from {opacity: 0; transform: translateY(-20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ayush Kumar Singh</h1>
+        <p>Creative Developer</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>Hello! I am Ayush, a young and passionate creative developer. I love building clean, modern websites with animations that make them stand out.</p>
+    </section>
+
+    <section>
+        <h2>Sample Projects</h2>
+        
+            <div class="project">
+              <a href="file:///C:/Users/cg901/OneDrive/Desktop/science%20project.html" target="_blank">
+                
+        <h3>Modern School Project</h3>
+ </a>
+<p>An interactive web page made
+ for a school project showcasing chemical
+ reactions with animations and diagrams.</p>
+</div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Me</h2>
+        <p>Email: <a href="mailto:cg901097@gmail.com">cg901097@gmail.com</a></p>
+            <P>Whatsapp no:<a href="https://wa.me/
+
+919905189212" target="_blank">919905189212</a>
+    </section>
+
+    <footer>
+        <p>© 2025 Ayush Kumar Singh | Creative Developer</p>
+    </footer>
+</body>
+</html>
